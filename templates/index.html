@@ -1,0 +1,385 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sun Real Estate & EB Contractor | Athipalayam</title>
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <meta name="description"
+          content="Sun Real Estate & EB Contractor in Athipalayam. Contact us for real estate and electrical contractor services.">
+
+    <!-- CSS Connection -->
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+
+        <div class="logo">
+            <h2>SUN</h2>
+            <p>REAL ESTATE & EB CONTRACTOR</p>
+        </div>
+
+        <nav>
+            <a href="#home" data-en="Home" data-ta="முகப்பு">Home</a>
+
+            <a href="#about" data-en="About" data-ta="எங்களைப் பற்றி">About</a>
+
+            <a href="#services" data-en="Services" data-ta="சேவைகள்">Services</a>
+
+            <a href="#contact" data-en="Contact" data-ta="தொடர்பு">Contact</a>
+        </nav>
+
+        <!-- Language Switch -->
+        <div class="language-switch">
+
+            <button onclick="changeLanguage('en')"
+                    id="englishBtn"
+                    class="active">
+                English
+            </button>
+
+            <button onclick="changeLanguage('ta')"
+                    id="tamilBtn">
+                தமிழ்
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- Banner Image -->
+    <section class="banner" id="home">
+    </section>
+
+
+    <!-- Welcome Content -->
+    <section class="welcome-section" id="about">
+
+        <h1 data-en="Welcome to Sun Real Estate"
+            data-ta="சன் ரியல் எஸ்டேட்டிற்கு வரவேற்கிறோம்">
+            Welcome to Sun Real Estate
+        </h1>
+
+        <p data-en="Your trusted destination for Real Estate and EB Contractor Services in Athipalayam."
+           data-ta="ஆத்திப்பாளையத்தில் ரியல் எஸ்டேட் மற்றும் மின்சார ஒப்பந்த சேவைகளுக்கான உங்கள் நம்பகமான நிறுவனம்.">
+           Your trusted destination for Real Estate and EB Contractor Services in Athipalayam.
+        </p>
+
+        <div class="quick-contact">
+
+            <a href="https://www.google.com/maps/dir/?api=1&destination=11.12815510432939,76.98114570772286"
+               target="_blank"
+               rel="noopener"
+               data-en="📍 Location"
+               data-ta="📍 இடம்">
+                📍 Location
+            </a>
+
+            <a href="tel:+919750353052"
+               data-en="☎ Call Now"
+               data-ta="☎ அழைக்கவும்">
+                ☎ Call Now
+            </a>
+
+            <a href="https://wa.me/919750353052"
+               target="_blank"
+               rel="noopener"
+               data-en="WhatsApp"
+               data-ta="வாட்ஸ்அப்">
+                WhatsApp
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+
+        <h2 data-en="Our Services"
+            data-ta="எங்கள் சேவைகள்">
+            Our Services
+        </h2>
+
+        <div class="service-container">
+
+            <div class="service-card" id="realestate">
+
+                <div class="service-icon">🏡</div>
+
+                <h3 data-en="Real Estate"
+                    data-ta="ரியல் எஸ்டேட்">
+                    Real Estate
+                </h3>
+
+                <p data-en="Find your ideal property and explore land and property opportunities."
+                   data-ta="உங்களுக்கான சிறந்த வீட்டு மனை மற்றும் சொத்து வாய்ப்புகளைக் கண்டறியுங்கள்.">
+                   Find your ideal property and explore land and property opportunities.
+                </p>
+
+                <a href="#realestate-details"
+                   data-en="View Details →"
+                   data-ta="மேலும் அறிய →">
+                    View Details →
+                </a>
+
+            </div>
+
+
+            <div class="service-card" id="ebservices">
+
+                <div class="service-icon">⚡</div>
+
+                <h3 data-en="EB Contractor"
+                    data-ta="மின்சார ஒப்பந்த சேவைகள்">
+                    EB Contractor
+                </h3>
+
+                <p data-en="Professional electrical contracting services."
+                   data-ta="தொழில்முறை மின்சார ஒப்பந்த சேவைகள்.">
+                   Professional electrical contracting services.
+                </p>
+
+                <a href="#eb-details"
+                   data-en="View Details →"
+                   data-ta="மேலும் அறிய →">
+                    View Details →
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    
+<!-- Real Estate Details -->
+<section class="detail-section" id="realestate-details">
+
+    <h2 data-en="🏡 Real Estate Services"
+        data-ta="🏡 ரியல் எஸ்டேட் சேவைகள்">
+        🏡 Real Estate Services
+    </h2>
+
+    <div class="service-list">
+
+        <p data-en="✔ Buying Land & Plots"
+           data-ta="✔ நிலம் மற்றும் வீட்டுமனைகள் வாங்குதல்">
+            ✔ Buying Land & Plots
+        </p>
+
+        <p data-en="✔ Selling Land & Plots"
+           data-ta="✔ நிலம் மற்றும் வீட்டுமனைகள் விற்பனை செய்தல்">
+            ✔ Selling Land & Plots
+        </p>
+
+        <p data-en="✔ Buying & Selling Houses"
+           data-ta="✔ வீடுகள் வாங்குதல் மற்றும் விற்பனை செய்தல்">
+            ✔ Buying & Selling Houses
+        </p>
+
+        <p data-en="✔ Property Consultation"
+           data-ta="✔ சொத்து ஆலோசனை">
+            ✔ Property Consultation
+        </p>
+
+        <p data-en="✔ Property Guidance"
+           data-ta="✔ சொத்து தொடர்பான வழிகாட்டுதல்">
+            ✔ Property Guidance
+        </p>
+
+    </div>
+
+    <p data-en="Contact M. Chinnasamy for property enquiries."
+       data-ta="சொத்து விவரங்களுக்கு M. சின்னசாமியைத் தொடர்பு கொள்ளுங்கள்.">
+        Contact M. Chinnasamy for property enquiries.
+    </p>
+
+    <a href="tel:+919750353052" class="section-btn"
+       data-en="☎ Contact Us"
+       data-ta="☎ எங்களைத் தொடர்பு கொள்ளுங்கள்">
+        ☎ Contact Us
+    </a>
+
+    <a href="https://wa.me/919750353052"
+       class="section-btn"
+       target="_blank"
+       rel="noopener"
+       data-en="WhatsApp"
+       data-ta="வாட்ஸ்அப்">
+        WhatsApp
+    </a>
+
+</section>
+
+
+<!-- EB Contractor Details -->
+<section class="detail-section" id="eb-details">
+
+    <h2 data-en="⚡ EB Contractor Services"
+        data-ta="⚡ மின்சார ஒப்பந்த சேவைகள்">
+        ⚡ EB Contractor Services
+    </h2>
+
+    <div class="service-list">
+
+        <p data-en="✔ New EB Connection Installation"
+           data-ta="✔ புதிய மின் இணைப்பு நிறுவுதல்">
+            ✔ New EB Connection Installation
+        </p>
+
+        <p data-en="✔ EB Connection Renewal"
+           data-ta="✔ மின் இணைப்பு புதுப்பித்தல்">
+            ✔ EB Connection Renewal
+        </p>
+
+        <p data-en="✔ EB Service-Related Assistance"
+           data-ta="✔ மின்சார சேவை தொடர்பான உதவி">
+            ✔ EB Service-Related Assistance
+        </p>
+
+        <p data-en="✔ Electrical Contracting Services"
+           data-ta="✔ மின்சார ஒப்பந்தப் பணிகள்">
+            ✔ Electrical Contracting Services
+        </p>
+
+    </div>
+
+    <p data-en="Contact M. Chinnasamy for EB service enquiries."
+       data-ta="மின்சார சேவை விவரங்களுக்கு M. சின்னசாமியைத் தொடர்பு கொள்ளுங்கள்.">
+        Contact M. Chinnasamy for EB service enquiries.
+    </p>
+
+    <a href="tel:+919750353052" class="section-btn"
+       data-en="☎ Contact Us"
+       data-ta="☎ எங்களைத் தொடர்பு கொள்ளுங்கள்">
+        ☎ Contact Us
+    </a>
+
+    <a href="https://wa.me/919750353052"
+       class="section-btn"
+       target="_blank"
+       rel="noopener"
+       data-en="WhatsApp"
+       data-ta="வாட்ஸ்அப்">
+        WhatsApp
+    </a>
+
+</section>
+
+
+    
+<!-- Contact Section -->
+<section class="detail-section" id="contact">
+
+    <h2 data-en="Contact Sun Real Estate"
+        data-ta="சன் ரியல் எஸ்டேட்டைத் தொடர்பு கொள்ளுங்கள்">
+        Contact Sun Real Estate
+    </h2>
+
+    <p>Chinnasamy M | 9750353052</p>
+
+    <!-- Contact Buttons -->
+    <div class="quick-contact">
+
+        <a href="tel:+919750353052">
+            ☎ Call Now
+        </a>
+
+        <a href="https://wa.me/919750353052"
+           target="_blank"
+           rel="noopener">
+            WhatsApp
+        </a>
+
+    </div>
+
+    <!-- Office Location -->
+    <h2 style="margin-top: 40px;">Our Office Location</h2>
+
+    <p>56 MDR489, Athipalayam, Tamil Nadu</p>
+
+    <div class="map-container">
+
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!3m2!1sen!2sin!4v1798091549180!5m2!1sen!2sin!6m8!1m7!1sDbmCiRMhqgvBsMr4H8sNzA!2m2!1d11.12815510432939!2d76.98114570772286!3f339.74116479613997!4f0.14827237518430536!5f0.7820865974627469"
+            width="600"
+            height="450"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin">
+        </iframe>
+
+    </div>
+
+    <!-- Get Directions -->
+    <a href="https://www.google.com/maps/dir/?api=1&destination=11.12815510432939,76.98114570772286"
+       target="_blank"
+       rel="noopener"
+       class="direction-btn">
+
+        📍 Get Directions to Our Office
+
+    </a>
+
+</section>
+
+
+<!-- Floating Call and WhatsApp Buttons -->
+<a href="tel:+919750353052"
+   class="floating-btn call-btn"
+   title="Call Now">
+    ☎
+</a>
+
+<a href="https://wa.me/919750353052"
+   class="floating-btn whatsapp-btn"
+   target="_blank"
+   rel="noopener"
+   title="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+
+
+    <!-- Tamil / English Language Script -->
+    <script>
+
+        function changeLanguage(language) {
+
+            document.querySelectorAll('[data-en]').forEach(element => {
+
+                element.textContent = element.getAttribute(
+                    language === 'ta' ? 'data-ta' : 'data-en'
+                );
+
+            });
+
+            document.documentElement.lang = language;
+
+            document.getElementById('englishBtn')
+                .classList.toggle('active', language === 'en');
+
+            document.getElementById('tamilBtn')
+                .classList.toggle('active', language === 'ta');
+
+        }
+
+    </script>
+
+</body>
+</html>
